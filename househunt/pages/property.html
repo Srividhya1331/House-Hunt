@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HouseHunt — Property Detail</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+<header class="header">
+  <div class="container header__inner">
+    <a href="../index.html" class="logo">House<span>Hunt</span></a>
+    <nav class="nav">
+      <a href="rent.html" class="nav__link">Rent</a>
+      <a href="buy.html" class="nav__link">Buy</a>
+      <a href="sell.html" class="nav__link">Sell</a>
+      <a href="agents.html" class="nav__link">Agents</a>
+    </nav>
+  </div>
+</header>
+<div class="page-content">
+  <div class="container">
+    <a href="javascript:history.back()" style="font-size:14px;color:#1D9E75;display:inline-block;margin-bottom:20px;">&larr; Back to listings</a>
+    <div id="propertyDetail" style="display:grid;grid-template-columns:1fr 340px;gap:32px;align-items:start;"></div>
+  </div>
+</div>
+<footer class="footer"><div class="footer__bottom"><p>&copy; 2026 HouseHunt. All rights reserved.</p></div></footer>
+<script src="../js/data.js"></script>
+<script>
+  const id = parseInt(new URLSearchParams(location.search).get('id'));
+  const l = LISTINGS.find(x => x.id === id) || LISTINGS[0];
+  document.getElementById('propertyDetail').innerHTML = `
+    <div>
+      <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:14px;display:block;">
+        <rect width="640" height="340" fill="${l.color}"/>
+        <rect x="0" y="210" width="640" height="130" fill="${l.bgColor}" opacity="0.55"/>
+        <rect x="160" y="70" width="320" height="270" fill="#fff" opacity="0.32"/>
+        <polygon points="320,18 480,74 160,74" fill="${l.color}" opacity="0.85"/>
+        <rect x="238" y="204" width="84" height="136" fill="${l.color}" opacity="0.65"/>
+        <rect x="176" y="132" width="96" height="68" fill="#fff" opacity="0.28"/>
+        <rect x="368" y="132" width="96" height="68" fill="#fff" opacity="0.28"/>
+        <circle cx="560" cy="50" r="44" fill="#FAC775" opacity="0.28"/>
+      </svg>
+      <h1 style="font-family:'Playfair Display',serif;font-size:28px;margin:24px 0 6px;">${l.title}</h1>
+      <p style="color:#5a5a5a;font-size:14px;margin-bottom:16px;">&#128205; ${l.address}</p>
+      <div style="display:flex;gap:20px;padding:16px 0;border-top:1px solid #e5e5e5;border-bottom:1px solid #e5e5e5;margin-bottom:20px;">
+        <span style="font-size:13px;color:#5a5a5a;">&#127963; ${l.beds} Bedrooms</span>
+        <span style="font-size:13px;color:#5a5a5a;">&#128704; ${l.baths} Bathrooms</span>
+        <span style="font-size:13px;color:#5a5a5a;">&#9632; ${l.sqft} sqft</span>
+      </div>
+      <h3 style="font-size:16px;font-weight:500;margin-bottom:10px;">About this property</h3>
+      <p style="font-size:14px;color:#5a5a5a;line-height:1.75;">This beautifully designed property offers a perfect blend of modern comfort and convenient location. Enjoy spacious rooms, premium fittings, and excellent connectivity to schools, hospitals, and business districts. Ideal for families or working professionals seeking quality living in the heart of the city.</p>
+      <h3 style="font-size:16px;font-weight:500;margin:24px 0 12px;">Key amenities</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        ${['Covered Parking','24/7 Security','Power Backup','Swimming Pool','Gym','Children Play Area','Club House','Lift'].map(a=>`<span style="font-size:12px;padding:5px 12px;border-radius:50px;background:#E1F5EE;color:#0F6E56;border:1px solid #9FE1CB;">${a}</span>`).join('')}
+      </div>
+    </div>
+    <div>
+      <div style="background:#fff;border:1px solid #e5e5e5;border-radius:14px;padding:24px;position:sticky;top:80px;">
+        <div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:500;margin-bottom:4px;">${l.price}<span style="font-size:14px;font-weight:400;color:#999;">${l.period}</span></div>
+        <div style="display:flex;align-items:center;gap:4px;font-size:13px;color:#BA7517;margin-bottom:20px;">&#9733; ${l.rating} rating</div>
+        <button class="btn btn--primary" style="width:100%;margin-bottom:10px;border-radius:10px;" onclick="alert('Booking confirmed! An agent will contact you within 24 hours.')">Schedule a visit</button>
+        <button class="btn btn--outline" style="width:100%;border-radius:10px;" onclick="alert('Virtual tour link has been sent to your email.')">Take virtual tour</button>
+        <div style="border-top:1px solid #e5e5e5;margin-top:20px;padding-top:20px;">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div style="width:44px;height:44px;border-radius:50%;background:#E1F5EE;display:flex;align-items:center;justify-content:center;font-weight:500;color:#0F6E56;font-size:14px;">SR</div>
+            <div>
+              <div style="font-weight:500;font-size:14px;">Suresh Reddy</div>
+              <div style="font-size:12px;color:#5a5a5a;">Senior Agent &middot; 142 deals</div>
+              <div style="font-size:12px;color:#1D9E75;margin-top:2px;">&#9733; 4.9 rating</div>
+            </div>
+          </div>
+          <button class="btn btn--outline" style="width:100%;margin-top:14px;border-radius:10px;font-size:13px;" onclick="alert('Agent contact details: +91 98765 43210')">Contact agent</button>
+        </div>
+      </div>
+    </div>`;
+</script>
+</body></html>

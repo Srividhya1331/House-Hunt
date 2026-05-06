@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+<header class="header">
+  <div class="container header__inner">
+    <a href="../index.html" class="logo">House<span>Hunt</span></a>
+    <nav class="nav">
+      <a href="rent.html" class="nav__link">Rent</a>
+      <a href="buy.html" class="nav__link">Buy</a>
+      <a href="sell.html" class="nav__link">Sell</a>
+      <a href="agents.html" class="nav__link">Agents</a>
+      <a href="list.html" class="btn btn--primary btn--sm">List Property</a>
+    </nav>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="rent.html">Rent</a><a href="buy.html">Buy</a>
+    <a href="sell.html">Sell</a><a href="agents.html">Agents</a>
+  </div>
+</header>
+<title>HouseHunt — Buy</title>
+<section class="page-hero">
+  <div class="container">
+    <h1>Buy a Property</h1>
+    <p>Browse verified listings and connect with trusted agents across India.</p>
+  </div>
+</section>
+<div class="page-content">
+  <div class="container">
+    <div class="filters">
+      <button class="chip chip--active" data-filter="all">All</button>
+      <button class="chip" data-filter="apartment">Apartment</button>
+      <button class="chip" data-filter="villa">Villa</button>
+      <button class="chip" data-filter="2bhk">2+ BHK</button>
+      <button class="chip" data-filter="furnished">Furnished</button>
+      <button class="chip" data-filter="pet">Pet-friendly</button>
+    </div>
+    <div class="listings" id="listings"></div>
+  </div>
+</div>
+<footer class="footer"><div class="footer__bottom"><p>&copy; 2026 HouseHunt. All rights reserved.</p></div></footer>
+<script src="../js/data.js"></script>
+<script src="../js/app.js"></script>
+</body></html>

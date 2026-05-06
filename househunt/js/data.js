@@ -1,0 +1,8 @@
+const LISTINGS = [
+  { id:1, type:"rent", category:"apartment", tags:["apartment","2bhk","furnished"], price:"₹22,000", period:"/mo", title:"Modern 3BHK in Banjara Hills", address:"Banjara Hills, Hyderabad", beds:3, baths:2, sqft:"1,450", rating:4.8, isNew:false, hasTour:true, color:"#9FE1CB", bgColor:"#E1F5EE" },
+  { id:2, type:"sale", category:"villa", tags:["villa","2bhk"], price:"₹85L", period:"", title:"Spacious Villa in Gachibowli", address:"Gachibowli, Hyderabad", beds:4, baths:3, sqft:"2,200", rating:4.6, isNew:true, hasTour:false, color:"#B5D4F4", bgColor:"#E6F1FB" },
+  { id:3, type:"rent", category:"villa", tags:["villa","pet","furnished"], price:"₹35,000", period:"/mo", title:"Luxury 4BHK Villa in Jubilee Hills", address:"Jubilee Hills, Hyderabad", beds:4, baths:3, sqft:"2,800", rating:4.9, isNew:false, hasTour:true, color:"#F4C0D1", bgColor:"#FBEAF0" },
+  { id:4, type:"rent", category:"apartment", tags:["apartment","2bhk","pet"], price:"₹18,500", period:"/mo", title:"Cozy 2BHK near HITEC City", address:"Madhapur, Hyderabad", beds:2, baths:2, sqft:"1,100", rating:4.5, isNew:true, hasTour:false, color:"#C0DD97", bgColor:"#EAF3DE" },
+  { id:5, type:"sale", category:"apartment", tags:["apartment","furnished","tour"], price:"₹62L", period:"", title:"Premium Flat in Kondapur", address:"Kondapur, Hyderabad", beds:3, baths:2, sqft:"1,750", rating:4.7, isNew:true, hasTour:true, color:"#CECBF6", bgColor:"#EEEDFE" },
+  { id:6, type:"rent", category:"apartment", tags:["apartment","2bhk"], price:"₹12,000", period:"/mo", title:"Budget 2BHK in Kukatpally", address:"Kukatpally, Hyderabad", beds:2, baths:1, sqft:"900", rating:4.3, isNew:false, hasTour:false, color:"#FAC775", bgColor:"#FAEEDA" }
+];

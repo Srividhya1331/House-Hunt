@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HouseHunt — List Your Property</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+<header class="header">
+  <div class="container header__inner">
+    <a href="../index.html" class="logo">House<span>Hunt</span></a>
+    <nav class="nav">
+      <a href="rent.html" class="nav__link">Rent</a>
+      <a href="buy.html" class="nav__link">Buy</a>
+      <a href="sell.html" class="nav__link">Sell</a>
+      <a href="agents.html" class="nav__link">Agents</a>
+    </nav>
+  </div>
+</header>
+<section class="page-hero">
+  <div class="container">
+    <h1>List Your Property</h1>
+    <p>Reach thousands of verified buyers and renters across India.</p>
+  </div>
+</section>
+<div class="page-content">
+  <div class="container" style="max-width:680px;">
+    <form id="listForm">
+      <div class="form-row">
+        <div class="form-group"><label>Listing type</label><select><option>For Rent</option><option>For Sale</option></select></div>
+        <div class="form-group"><label>Property type</label><select><option>Apartment</option><option>Villa</option><option>Plot</option><option>Commercial</option></select></div>
+      </div>
+      <div class="form-group"><label>Property title</label><input type="text" placeholder="e.g. Spacious 3BHK in Banjara Hills"/></div>
+      <div class="form-group"><label>Address</label><input type="text" placeholder="Full address including locality and city"/></div>
+      <div class="form-row">
+        <div class="form-group"><label>Price (₹)</label><input type="number" placeholder="e.g. 25000"/></div>
+        <div class="form-group"><label>Area (sqft)</label><input type="number" placeholder="e.g. 1200"/></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Bedrooms</label><select><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+        <div class="form-group"><label>Bathrooms</label><select><option>1</option><option>2</option><option>3</option><option>4+</option></select></div>
+      </div>
+      <div class="form-group"><label>Description</label><textarea placeholder="Describe your property — amenities, nearby landmarks, special features…"></textarea></div>
+      <div class="form-row">
+        <div class="form-group"><label>Contact name</label><input type="text" placeholder="Your full name"/></div>
+        <div class="form-group"><label>Contact phone</label><input type="tel" placeholder="+91 XXXXX XXXXX"/></div>
+      </div>
+      <button type="submit" class="btn btn--primary" style="width:100%;border-radius:10px;padding:14px;">Submit Listing</button>
+    </form>
+  </div>
+</div>
+<footer class="footer"><div class="footer__bottom"><p>&copy; 2026 HouseHunt. All rights reserved.</p></div></footer>
+<script>
+  document.getElementById('listForm').addEventListener('submit', e => {
+    e.preventDefault();
+    alert('Your listing has been submitted! Our team will review and publish it within 24 hours.');
+  });
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  if (hamburger && mobileNav) hamburger.addEventListener('click', () => mobileNav.classList.toggle('open'));
+</script>
+</body></html>
